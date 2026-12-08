@@ -1,0 +1,36 @@
+@ECommerce.API_HostAddress = https://localhost:7162
+
+### Get all products, including brand and type, with default paging
+GET {{ECommerce.API_HostAddress}}/api/products
+Accept: application/json
+
+### Get one product
+GET {{ECommerce.API_HostAddress}}/api/products/1
+Accept: application/json
+
+### Filter by brand or type (or both)
+GET {{ECommerce.API_HostAddress}}/api/products?brandId=1&typeId=2&pageIndex=1&pageSize=6
+Accept: application/json
+
+### Search by product name
+GET {{ECommerce.API_HostAddress}}/api/products?search=shirt
+Accept: application/json
+
+### Sort by name or price: nameAsc, nameDesc, priceAsc, priceDesc
+GET {{ECommerce.API_HostAddress}}/api/products?sort=priceDesc
+Accept: application/json
+
+### Second page, six products per page
+GET {{ECommerce.API_HostAddress}}/api/products?pageIndex=2&pageSize=6
+Accept: application/json
+
+### Get brands
+GET {{ECommerce.API_HostAddress}}/api/products/brands
+Accept: application/json
+
+### Get product types
+GET {{ECommerce.API_HostAddress}}/api/products/types
+Accept: application/json
+
+### Get a product picture
+GET {{ECommerce.API_HostAddress}}/images/products/ClassicWhiteTShirt.jpeg
